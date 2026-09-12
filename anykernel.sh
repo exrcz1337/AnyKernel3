@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=6.6 GKI Test Gale by @exerczz1
+kernel.string=RemiKernel by @trippedknox
 do.devicecheck=0
 do.modules=0
 do.systemless=1
