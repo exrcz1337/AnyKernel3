@@ -4,13 +4,16 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=6.6 GKI Test Gale by @exerczz1
-do.devicecheck=0
+kernel.string=Mainline Linux 7.1 for Xiaomi 11T (agate) by @exerczz1
+do.devicecheck=1
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=
+device.name1=agate
+device.name2=agatein
+device.name3=21081111RG
+device.name4=21081111I
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
